@@ -1,6 +1,6 @@
 # Urban heat around LA28 Olympic facilities
 
-<img width="680" height="1348" alt="LA28VenuePlanMobile" src="https://github.com/user-attachments/assets/51377e23-9195-4a3f-82aa-6f7af7775119" />
+<img width="700" height="438" alt="images" src="https://github.com/user-attachments/assets/6b3cd3a7-3dbc-44a8-8d00-36bb26662c50" />
 
 ## About: 
 As the LA28 Olympic Games approaches, many events will take place within stadiums and parks outside and the main concern will be the intense heat that comes with the summer. As a result the LA28 community will be taking action by providing more shade and heat mitigation for the athletes, spectators, and workers. The goal of this notebook is to calculate the average surface temperature in a 500 meter radius of each LA28 Olympic facility and analyze which facilities sit in areas hotter or cooler than the Los Angeles. We will use Landsat Collection 2 Level-2 data for surface temperature at a specific summer day with clear skies. After visualizing which facilities will be cooler or hotter than the average urban area temperature, we can identify the facilities that need to be prioritized for heat mitigation. 
