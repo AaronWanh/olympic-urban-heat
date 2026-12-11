@@ -42,8 +42,6 @@ The urban area boundaries are obtained from the U.S. Census Bureau's 2026 TIGER/
 
 Data source: 2026 TIGER/Line Shapefiles
 
-Required shapefile: tl_2026_us_uac20.shp and its accompanying files.
-
 ### LA28 Facilities
 The LA28 facilities dataset contains the names, geographic coordinates, and other characteristics of 19 permanent Olympic competition facilities. Download la28-facilities.csv from the Google Drive folder provided by the course instructor and place it directly in the data/ directory.
 
